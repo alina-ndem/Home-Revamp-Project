@@ -2094,8 +2094,8 @@ window.PRODUCTS=[
    {
     "src": "images/lobby-magnet-display.webp",
     "thumb": "images/lobby-magnet-display-sm.webp",
-    "w": 1400,
-    "h": 1120,
+    "w": 1000,
+    "h": 1000,
     "top": "#978a7f",
     "bot": "#e5cab7"
    }
