@@ -198,6 +198,11 @@ h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.02}
 .fab::after{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid var(--wa);animation:pulse 2.4s infinite}
 @keyframes pulse{0%{transform:scale(1);opacity:.7}100%{transform:scale(1.6);opacity:0}}
 
+/* ===== Calculator with Description ===== */
+.lb-desc ul{margin:0 0 12px 18px;padding:0;font-size:.92rem;color:#4a423b}
+.lb-desc li{margin-bottom:4px}
+.lb-desc p{font-size:.92rem;font-style:italic;color:var(--muted)}
+
 /* ===== lightbox ===== */
 .lb[hidden]{display:none}
 .lb{position:fixed;inset:0;z-index:100;display:grid;place-items:center;padding:20px}
