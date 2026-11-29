@@ -137,6 +137,7 @@
     $("#lbName").textContent = cur.name;
     $("#lbCat").textContent = catName[cur.category];
     $("#lbPrice").innerHTML = cur.price == null ? '<span class="ask">Ask for price</span>' : "AED " + fmt(cur.price) + (cur.was ? "<s>AED " + fmt(cur.was) + "</s>" : "");
+    $("#lbDesc").innerHTML = (cur.desc ? '<ul>' + cur.desc.map(function (d) { return '<li>' + esc(d) + '</li>'; }).join("") + '</ul>' : '') + (cur.note ? '<p>' + esc(cur.note) + '</p>' : '');
     $("#lbWa").href = waLink(cur);
     $("#lbSold").innerHTML = soldSvg(); $("#lbSold").hidden = !cur.sold;
     $("#lbThumbs").innerHTML = cur.images.length > 1 ? cur.images.map(function (im, i) { return '<button data-i="' + i + '" aria-label="Photo ' + (i + 1) + '"><img src="' + im.thumb + '" alt=""></button>'; }).join("") : "";
