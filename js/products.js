@@ -115,7 +115,7 @@ window.PRODUCTS=[
     "bot": "#5f381d"
    }
   ],
-  "sold": false,
+  "sold": true,
   "v": 0.667
  },
  {
@@ -269,7 +269,7 @@ window.PRODUCTS=[
     "bot": "#c5b4a4"
    }
   ],
-  "sold": false
+  "sold": true
  },
  {
   "id": "master-lg-fridge",
@@ -551,7 +551,7 @@ window.PRODUCTS=[
     "top": "#bbac95"
    }
   ],
-  "sold": false
+  "sold": true
  },
  {
   "id": "noir-dressing",
@@ -622,7 +622,7 @@ window.PRODUCTS=[
     "top": "#e8dbc2"
    }
   ],
-  "sold": false
+  "sold": true
  },
  {
   "id": "noir-vase-set",
@@ -1402,7 +1402,7 @@ window.PRODUCTS=[
     "bot": "#ca9d74"
    }
   ],
-  "sold": false,
+  "sold": true,
   "v": 0.565
  },
  {
@@ -1438,7 +1438,7 @@ window.PRODUCTS=[
     "bot": "#d7bd9f"
    }
   ],
-  "sold": false,
+  "sold": true,
   "v": 0.741
  },
  {
@@ -1456,7 +1456,7 @@ window.PRODUCTS=[
     "bot": "#cebca4"
    }
   ],
-  "sold": false,
+  "sold": true,
   "v": 0.871
  },
  {
@@ -1474,7 +1474,7 @@ window.PRODUCTS=[
     "bot": "#dbc097"
    }
   ],
-  "sold": false,
+  "sold": true,
   "v": 0.647
  },
  {
@@ -1492,7 +1492,7 @@ window.PRODUCTS=[
     "bot": "#e2c6a2"
    }
   ],
-  "sold": false,
+  "sold": true,
   "v": 0.714
  },
  {
@@ -1510,7 +1510,7 @@ window.PRODUCTS=[
     "bot": "#b2aba6"
    }
   ],
-  "sold": false,
+  "sold": true,
   "v": 0.663
  },
  {
@@ -1527,7 +1527,7 @@ window.PRODUCTS=[
     "top": "#ecd8b7"
    }
   ],
-  "sold": false
+  "sold": true
  },
  {
   "id": "lobby-rug-shag",
