@@ -2243,6 +2243,32 @@ window.PRODUCTS=[
   ],
   "sold": true
  },
+  {
+  "id": "ti-nspire-cx-ii-t",
+  "name": "Texas Instruments TI-Nspire CX II-T Graphing Calculator",
+  "price": 580,
+  "category": "gadgets",
+  "images": [
+   {
+    "src": "images/ti-nspire.webp",
+    "thumb": "images/ti-nspire-sm.webp",
+    "w": 1214,
+    "h": 1295,
+    "top": "#2a2a2a",
+    "bot": "#111111"
+   }
+  ],
+  "desc": [
+   "Exam-approved for IB, AP & SAT examinations",
+   "Non-CAS model",
+   "Excellent condition, lightly used only for exams",
+   "Holds a full charge",
+   "Includes original red slide cover, charging cable and instruction booklet"
+  ],
+  "note": "An excellent calculator for students, in great condition!",
+  "sold": false,
+  "v": 0.9
+ },
  {
   "id": "car-lexus-rx350-fsport",
   "name": "Lexus RX 350 F-Sport 2020",
