@@ -346,7 +346,7 @@ window.PRODUCTS=[
     "bot": "#d9c7b9"
    }
   ],
-  "sold": false,
+  "sold": true,
   "v": 0.706
  },
  {
