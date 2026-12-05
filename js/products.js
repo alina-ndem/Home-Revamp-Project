@@ -641,6 +641,31 @@ window.PRODUCTS=[
   ],
   "sold": false
  },
+  {
+  "id": "noir-closet",
+  "name": "Walk-in Closet Shelving & Hanging Rods",
+  "price": null,
+  "category": "noir",
+  "images": [
+   {
+    "src": "images/noir-closet-1.webp",
+    "thumb": "images/noir-closet-1-sm.webp",
+    "w": 1448,
+    "h": 1086,
+    "top": "#f3e3d2",
+    "bot": "#b9a99c"
+   },
+   {
+    "src": "images/noir-closet-2.webp",
+    "thumb": "images/noir-closet-2-sm.webp",
+    "w": 1448,
+    "h": 1086,
+    "top": "#dacab7",
+    "bot": "#b4a298"
+   }
+  ],
+  "sold": false
+ },
  {
   "id": "noir-leather-chair",
   "name": "Leather Office Chair",
