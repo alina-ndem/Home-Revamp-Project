@@ -2110,6 +2110,40 @@ window.PRODUCTS=[
   ],
   "sold": false
  },
+  {
+  "id": "lobby-mirror-shelf",
+  "name": "Beveled Wall Mirror with Glass Shelf & Light",
+  "price": null,
+  "category": "lobby",
+  "images": [
+   {
+    "src": "images/lobby-mirror-shelf.webp",
+    "thumb": "images/lobby-mirror-shelf-sm.webp",
+    "w": 1050,
+    "h": 1400,
+    "top": "#d7c2ac",
+    "bot": "#d3c0a0"
+   }
+  ],
+  "sold": false
+ },
+ {
+  "id": "lobby-mirror-full",
+  "name": "Full-Length Beveled Wall Mirror with Light",
+  "price": null,
+  "category": "lobby",
+  "images": [
+   {
+    "src": "images/lobby-mirror-full.webp",
+    "thumb": "images/lobby-mirror-full-sm.webp",
+    "w": 1050,
+    "h": 1400,
+    "top": "#c7b49d",
+    "bot": "#dec4a4"
+   }
+  ],
+  "sold": false
+ },
  {
   "id": "lobby-magnet-display",
   "name": "Fridge Magnet Display (21 Pieces)",
