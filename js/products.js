@@ -41,6 +41,10 @@ window.CATEGORIES=[
   "name": "The Modern Maison"
  },
  {
+  "id": "storage",
+  "name": "Storage Room"
+ },
+ {
   "id": "cars",
   "name": "The Motor Atelier"
  }
@@ -2327,6 +2331,82 @@ window.PRODUCTS=[
   "note": "An excellent calculator for students, in great condition!",
   "sold": false,
   "v": 0.9
+ },
+  {
+  "id": "storage-maple-bookcase",
+  "name": "Maple Four-Column Bookcase (4 Units)",
+  "price": null,
+  "category": "storage",
+  "images": [
+   {
+    "src": "images/storage-maple-bookcase.webp",
+    "thumb": "images/storage-maple-bookcase-sm.webp",
+    "w": 1400,
+    "h": 1050,
+    "top": "#f4e7db",
+    "bot": "#e1cbbd"
+   }
+  ],
+  "sold": false
+ },
+ {
+  "id": "storage-window-shelves",
+  "name": "Pair of Wall Shelves with Chrome Hanging Rods",
+  "price": null,
+  "category": "storage",
+  "images": [
+   {
+    "src": "images/storage-window-shelves.webp",
+    "thumb": "images/storage-window-shelves-sm.webp",
+    "w": 1400,
+    "h": 1050,
+    "top": "#c4b7ad",
+    "bot": "#d7c7b7"
+   }
+  ],
+  "sold": false
+ },
+ {
+  "id": "storage-oak-shelf-3",
+  "name": "Oak Wall Shelf with Chrome Rod (3 Compartments)",
+  "price": null,
+  "category": "storage",
+  "images": [
+   {
+    "src": "images/storage-oak-shelf-ac.webp",
+    "thumb": "images/storage-oak-shelf-ac-sm.webp",
+    "w": 1400,
+    "h": 1050,
+    "top": "#e5ded8",
+    "bot": "#e3d1bb"
+   }
+  ],
+  "sold": false
+ },
+ {
+  "id": "storage-oak-shelf-2",
+  "name": "Oak Wall Shelf with Chrome Rod (2 Compartments)",
+  "price": null,
+  "category": "storage",
+  "images": [
+   {
+    "src": "images/storage-oak-shelf-rod.webp",
+    "thumb": "images/storage-oak-shelf-rod-sm.webp",
+    "w": 1400,
+    "h": 788,
+    "top": "#f2e8dc",
+    "bot": "#ebdfd2"
+   },
+   {
+    "src": "images/storage-oak-shelf-rod-2.webp",
+    "thumb": "images/storage-oak-shelf-rod-2-sm.webp",
+    "w": 1400,
+    "h": 1050,
+    "top": "#e7d9c9",
+    "bot": "#dfd0bd"
+   }
+  ],
+  "sold": false
  },
  {
   "id": "car-lexus-rx350-fsport",
