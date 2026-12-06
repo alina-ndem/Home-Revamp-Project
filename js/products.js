@@ -495,17 +495,17 @@ window.PRODUCTS=[
  },
  {
   "id": "noir-bed",
-  "name": "Queen Bed with Mattress",
+  "name": "Queen Bed with Mattress and Two Side Tables",
   "price": 600,
   "category": "noir",
   "images": [
    {
-    "src": "images/noir-bed-grey.webp",
-    "thumb": "images/noir-bed-grey-sm.webp",
+    "src": "images/noir-bed-wide.webp",
+    "thumb": "images/noir-bed-wide-sm.webp",
     "w": 1331,
-    "h": 1181,
-    "top": "#f4ece8",
-    "bot": "#beb1af"
+    "h": 887,
+    "top": "#f2ebe4",
+    "bot": "#a49997"
    }
   ],
   "sold": false
