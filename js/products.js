@@ -594,7 +594,7 @@ window.PRODUCTS=[
   {
   "id": "noir-cabinet",
   "name": "Black Double Bookcase Shelving Unit",
-  "price": null,
+  "price": 120,
   "category": "noir",
   "images": [
    {
@@ -660,7 +660,7 @@ window.PRODUCTS=[
   {
   "id": "noir-closet",
   "name": "Walk-in Closet Shelving & Hanging Rods",
-  "price": null,
+  "price": 50,
   "category": "noir",
   "images": [
    {
@@ -1809,22 +1809,6 @@ window.PRODUCTS=[
   "sold": false
  },
  {
-  "id": "pink-black-bookcase",
-  "name": "Black Bookcase Cabinet",
-  "price": 79,
-  "category": "pink",
-  "images": [
-   {
-    "src": "images/pink-black-bookcase.webp",
-    "thumb": "images/pink-black-bookcase-sm.webp",
-    "w": 1050,
-    "h": 1400,
-    "top": "#e5d4b6"
-   }
-  ],
-  "sold": false
- },
- {
   "id": "pink-porcelain-dolls",
   "name": "Handmade Porcelain Dolls, Pair with 2 Dresses Each",
   "price": 399,
@@ -2347,7 +2331,7 @@ window.PRODUCTS=[
   {
   "id": "storage-maple-bookcase",
   "name": "Maple Four-Column Bookcase (4 Units)",
-  "price": null,
+  "price": 99,
   "category": "storage",
   "images": [
    {
@@ -2364,7 +2348,7 @@ window.PRODUCTS=[
  {
   "id": "storage-window-shelves",
   "name": "Pair of Wall Shelves with Chrome Hanging Rods",
-  "price": null,
+  "price": 49,
   "category": "storage",
   "images": [
    {
@@ -2381,7 +2365,7 @@ window.PRODUCTS=[
  {
   "id": "storage-oak-shelf-3",
   "name": "Oak Wall Shelf with Chrome Rod (3 Compartments)",
-  "price": null,
+  "price": 79,
   "category": "storage",
   "images": [
    {
@@ -2398,7 +2382,7 @@ window.PRODUCTS=[
  {
   "id": "storage-oak-shelf-2",
   "name": "Oak Wall Shelf with Chrome Rod (2 Compartments)",
-  "price": null,
+  "price": 49,
   "category": "storage",
   "images": [
    {
