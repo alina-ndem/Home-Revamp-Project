@@ -2112,8 +2112,8 @@ window.PRODUCTS=[
  },
   {
   "id": "lobby-mirror-shelf",
-  "name": "Beveled Wall Mirror with Glass Shelf & Light",
-  "price": null,
+  "name": "Beveled Wall Mirror with Glass Shelf",
+  "price": 79,
   "category": "lobby",
   "images": [
    {
@@ -2130,7 +2130,7 @@ window.PRODUCTS=[
  {
   "id": "lobby-mirror-full",
   "name": "Full-Length Beveled Wall Mirror with Light",
-  "price": null,
+  "price": 99,
   "category": "lobby",
   "images": [
    {
