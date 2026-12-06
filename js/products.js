@@ -480,7 +480,7 @@ window.PRODUCTS=[
  {
   "id": "noir-sofa-two",
   "name": "Two-Seater Leather Sofa with Ottoman and Side Table",
-  "price": 499,
+  "price": 449,
   "category": "noir",
   "images": [
    {
@@ -496,7 +496,7 @@ window.PRODUCTS=[
  {
   "id": "noir-bed",
   "name": "Queen Bed with Mattress and Two Side Tables",
-  "price": 600,
+  "price": 699,
   "category": "noir",
   "images": [
    {
@@ -512,8 +512,8 @@ window.PRODUCTS=[
  },
  {
   "id": "noir-sofa-long",
-  "name": "Long Leather Sofa with Side Table",
-  "price": 399,
+  "name": "Long Leather Sofa",
+  "price": 349,
   "category": "noir",
   "images": [
    {
