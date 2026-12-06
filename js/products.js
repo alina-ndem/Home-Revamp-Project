@@ -500,11 +500,12 @@ window.PRODUCTS=[
   "category": "noir",
   "images": [
    {
-    "src": "images/noir-bed.webp",
-    "thumb": "images/noir-bed-sm.webp",
-    "w": 1240,
-    "h": 1268,
-    "top": "#faeed5"
+    "src": "images/noir-bed-grey.webp",
+    "thumb": "images/noir-bed-grey-sm.webp",
+    "w": 1331,
+    "h": 1181,
+    "top": "#f4ece8",
+    "bot": "#beb1af"
    }
   ],
   "sold": false
@@ -562,20 +563,14 @@ window.PRODUCTS=[
   "name": "Black Dressing Table with Stool",
   "price": 200,
   "category": "noir",
-  "images": [
+    "images": [
    {
-    "src": "images/noir-dressing.webp",
-    "thumb": "images/noir-dressing-sm.webp",
+    "src": "images/noir-dressing-glossy.webp",
+    "thumb": "images/noir-dressing-glossy-sm.webp",
     "w": 1050,
     "h": 1400,
-    "top": "#e3cda7"
-   },
-   {
-    "src": "images/noir-dressing-2.webp",
-    "thumb": "images/noir-dressing-2-sm.webp",
-    "w": 1050,
-    "h": 1400,
-    "top": "#504a3f"
+    "top": "#e1c3a1",
+    "bot": "#b9a48d"
    }
   ],
   "sold": false
@@ -592,6 +587,23 @@ window.PRODUCTS=[
     "w": 1050,
     "h": 1400,
     "top": "#fdefcf"
+   }
+  ],
+  "sold": false
+ },
+  {
+  "id": "noir-cabinet",
+  "name": "Black Double Bookcase Shelving Unit",
+  "price": null,
+  "category": "noir",
+  "images": [
+   {
+    "src": "images/noir-cabinet.webp",
+    "thumb": "images/noir-cabinet-sm.webp",
+    "w": 1400,
+    "h": 933,
+    "top": "#fde7cd",
+    "bot": "#c3b5b0"
    }
   ],
   "sold": false
