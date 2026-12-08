@@ -137,7 +137,7 @@ window.PRODUCTS=[
     "bot": "#dbcbba"
    }
   ],
-  "sold": false,
+  "sold": true,
   "v": 0.663
  },
  {
