@@ -1211,7 +1211,7 @@ window.PRODUCTS=[
     "bot": "#c4976d"
    }
   ],
-  "sold": false,
+  "sold": true,
   "v": 0.624
  },
  {
@@ -1229,7 +1229,7 @@ window.PRODUCTS=[
     "bot": "#e4cdbe"
    }
   ],
-  "sold": false,
+  "sold": true,
   "v": 0.596
  },
  {
@@ -1337,7 +1337,7 @@ window.PRODUCTS=[
     "bot": "#cfac90"
    }
   ],
-  "sold": false,
+  "sold": true,
   "v": 0.733
  },
  {
@@ -1355,7 +1355,7 @@ window.PRODUCTS=[
     "bot": "#dcbfa4"
    }
   ],
-  "sold": false,
+  "sold": true,
   "v": 0.514
  },
  {
@@ -1373,7 +1373,7 @@ window.PRODUCTS=[
     "bot": "#ddc6b2"
    }
   ],
-  "sold": false,
+  "sold": true,
   "v": 0.78
  },
  {
@@ -1391,7 +1391,7 @@ window.PRODUCTS=[
     "bot": "#cfb299"
    }
   ],
-  "sold": false,
+  "sold": true,
   "v": 0.604
  },
  {
@@ -1461,7 +1461,7 @@ window.PRODUCTS=[
     "bot": "#876955"
    }
   ],
-  "sold": false,
+  "sold": true,
   "v": 0.612
  },
  {
@@ -2159,7 +2159,7 @@ window.PRODUCTS=[
     "bot": "#e5cab7"
    }
   ],
-  "sold": false
+  "sold": true
  },
  {
   "id": "gadget-westpoint-freezer",
