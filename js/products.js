@@ -180,7 +180,7 @@ window.PRODUCTS=[
     "bot": "#bd9e85"
    }
   ],
-  "sold": false
+  "sold": true
  },
  {
   "id": "master-treadmill",
@@ -222,7 +222,7 @@ window.PRODUCTS=[
     "bot": "#d5b79e"
    }
   ],
-  "sold": false
+  "sold": true
  },
  {
   "id": "master-ivy-vase",
@@ -239,7 +239,7 @@ window.PRODUCTS=[
     "bot": "#b7aa82"
    }
   ],
-  "sold": false
+  "sold": true
  },
  {
   "id": "master-persian-rug",
@@ -589,7 +589,7 @@ window.PRODUCTS=[
     "top": "#fdefcf"
    }
   ],
-  "sold": false
+  "sold": true
  },
   {
   "id": "noir-cabinet",
@@ -606,7 +606,7 @@ window.PRODUCTS=[
     "bot": "#c3b5b0"
    }
   ],
-  "sold": false
+  "sold": true
  },
  {
   "id": "noir-console",
@@ -655,7 +655,7 @@ window.PRODUCTS=[
     "bot": "#483d36"
    }
   ],
-  "sold": false
+  "sold": true
  },
   {
   "id": "noir-closet",
