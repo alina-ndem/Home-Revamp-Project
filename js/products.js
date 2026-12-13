@@ -440,7 +440,7 @@ window.PRODUCTS=[
     "bot": "#dec3ae"
    }
   ],
-  "sold": false,
+  "sold": true,
   "v": 0.714
  },
  {
@@ -712,7 +712,7 @@ window.PRODUCTS=[
     "top": "#f4daae"
    }
   ],
-  "sold": false
+  "sold": true
  },
  {
   "id": "noir-lamp-floor",
@@ -728,7 +728,7 @@ window.PRODUCTS=[
     "top": "#e8cda6"
    }
   ],
-  "sold": false
+  "sold": true
  },
  {
   "id": "lounge-massage",
@@ -1823,7 +1823,7 @@ window.PRODUCTS=[
     "top": "#eedfc4"
    }
   ],
-  "sold": false
+  "sold": true
  },
  {
   "id": "pink-rug-storybook",
