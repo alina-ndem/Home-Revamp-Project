@@ -332,7 +332,7 @@ window.PRODUCTS=[
     "bot": "#dccbbf"
    }
   ],
-  "sold": false,
+  "sold": true,
   "v": 0.604
  },
  {
@@ -368,7 +368,7 @@ window.PRODUCTS=[
     "bot": "#c0a590"
    }
   ],
-  "sold": false,
+  "sold": true,
   "v": 0.529
  },
  {
@@ -508,7 +508,7 @@ window.PRODUCTS=[
     "bot": "#a49997"
    }
   ],
-  "sold": false
+  "sold": true
  },
  {
   "id": "noir-sofa-long",
@@ -540,7 +540,7 @@ window.PRODUCTS=[
     "top": "#e5cea9"
    }
   ],
-  "sold": false
+  "sold": true
  },
  {
   "id": "noir-curtain-taupe",
@@ -573,7 +573,7 @@ window.PRODUCTS=[
     "bot": "#b9a48d"
    }
   ],
-  "sold": false
+  "sold": true
  },
  {
   "id": "noir-desk",
@@ -622,7 +622,7 @@ window.PRODUCTS=[
     "top": "#dec49e"
    }
   ],
-  "sold": false
+  "sold": true
  },
  {
   "id": "noir-curtain-silver",
@@ -981,7 +981,7 @@ window.PRODUCTS=[
     "bot": "#d59f7b"
    }
   ],
-  "sold": false,
+  "sold": true,
   "v": 0.675
  },
  {
@@ -1193,7 +1193,7 @@ window.PRODUCTS=[
     "bot": "#cca07b"
    }
   ],
-  "sold": false,
+  "sold": true,
   "v": 0.443
  },
  {
@@ -1584,7 +1584,7 @@ window.PRODUCTS=[
     "top": "#f2e4c9"
    }
   ],
-  "sold": false
+  "sold": true
  },
  {
   "id": "lobby-vanity-black-gold",
@@ -1632,7 +1632,7 @@ window.PRODUCTS=[
     "top": "#eed8b7"
    }
   ],
-  "sold": false
+  "sold": true
  },
  {
   "id": "lobby-office-chair",
