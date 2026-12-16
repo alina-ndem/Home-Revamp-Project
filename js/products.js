@@ -2164,7 +2164,7 @@ window.PRODUCTS=[
  {
   "id": "gadget-westpoint-freezer",
   "name": "Westpoint Upright Freezer",
-  "price": null,
+  "price": 400,
   "category": "gadgets",
   "images": [
    {
@@ -2184,7 +2184,7 @@ window.PRODUCTS=[
     "bot": "#c7ac91"
    }
   ],
-  "sold": false
+  "sold": true
  },
  {
   "id": "gadget-samsung-fridge",
